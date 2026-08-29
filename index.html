@@ -1,0 +1,1755 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <meta name="bingbot" content="index,follow">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+  <title>久久精彩在线视频6_高清影视在线观看|热门剧集</title>
+  <meta name="description" content="久久精彩在线视频6提供高清影视在线播放服务，覆盖热门电影、电视剧、综艺、动漫等海量内容。平台界面简洁流畅，支持多端同步观看，智能推荐算法精准匹配用户喜好，带来沉浸式追剧体验。立即访问久久精彩在线视频6，畅享无尽影视乐趣！">
+  <meta name="keywords" content="久久精彩在线视频6,在线视频网站,高清影视播放,热门电视剧,电影在线观看,综艺动漫,免费观影">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #6366F1;
+      --primary-light: #818CF8;
+      --primary-bg: #EEF2FF;
+      --accent: #F59E0B;
+      --accent-light: #FCD34D;
+      --success: #10B981;
+      --bg-light: #F5F3FF;
+      --bg-white: #FFFFFF;
+      --bg-gray: #F8FAFC;
+      --text-dark: #1E1B4B;
+      --text-gray: #6B7280;
+      --text-light: #9CA3AF;
+      --radius：24px;
+      --radius-pill: 70px;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.10);
+      --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.15);
+      --gradient-brand: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #F59E0B 100%);
+      --radius: 24px;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--text-dark);
+      background: var(--bg-light);
+      overflow-x: hidden;
+    }
+    /* ===== 固定导航栏 ===== */
+    .site-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 1px 15px rgba(0, 0, 0, 0.06);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      padding: 0 24px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      height: 42px;
+    }
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      background: var(--gradient-brand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: white;
+    }
+    .logo-text {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: 1px;
+      line-height: 42px;
+      white-space: nowrap;
+    }
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 36px;
+      align-items: center;
+    }
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--text-gray);
+      font-size: 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+      white-space: nowrap;
+    }
+    .nav-menu a:hover {
+      color: var(--primary);
+    }
+    @media (max-width: 768px) {
+      .nav-menu {
+        display: none;
+      }
+      .nav-inner {
+        justify-content: center;
+      }
+    }
+    /* ===== Banner ===== */
+    .banner {
+      min-height: 600px;
+      height: 65vh;
+      background: linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 50%, #FDF4FF 100%);
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 80px 0 40px;
+    }
+    .banner::before {
+      content: '';
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.25) 0%, transparent 70%);
+      border-radius: 50%;
+      top: -100px;
+      right: 10%;
+      animation: float 8s ease-in-out infinite alternate;
+    }
+    .banner::after {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.2) 0%, transparent 70%);
+      border-radius: 50%;
+      bottom: -50px;
+      left: 5%;
+      animation: float 12s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes float {
+      0% {
+        transform: translateY(0) scale(1);
+      }
+      100% {
+        transform: translateY(-30px) scale(1.05);
+      }
+    }
+    .banner-particles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .banner-particles span {
+      position: absolute;
+      display: block;
+      width: 6px;
+      height: 6px;
+      background: rgba(99, 102, 241, 0.4);
+      border-radius: 50%;
+      animation: rise 15s linear infinite;
+    }
+    .banner-particles span:nth-child(1) { left: 10%; bottom: -20px; animation-duration: 12s; }
+    .banner-particles span:nth-child(2) { left: 30%; bottom: -30px; animation-duration: 18s; }
+    .banner-particles span:nth-child(3) { left: 50%; bottom: -10px; animation-duration: 14s; }
+    .banner-particles span:nth-child(4) { left: 70%; bottom: -40px; animation-duration: 20s; }
+    .banner-particles span:nth-child(5) { left: 90%; bottom: -25px; animation-duration: 16s; }
+    .banner-particles span:nth-child(6) { left: 20%; bottom: -50px; animation-duration: 22s; }
+    .banner-particles span:nth-child(7) { left: 65%; bottom: -15px; animation-duration: 13s; }
+    @keyframes rise {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-90vh) scale(0.5);
+        opacity: 0;
+      }
+    }
+    .banner-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 10;
+      width: 100%;
+    }
+    .banner-left {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .banner-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      border-radius: 100px;
+      padding: 6px 20px;
+      font-size: 14px;
+      color: var(--text-dark);
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+      width: fit-content;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    .banner-tag i {
+      color: var(--accent);
+      font-size: 14px;
+    }
+    .banner h1 {
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text-dark);
+      letter-spacing: -1px;
+    }
+    .banner-desc {
+      color: var(--text-gray);
+      font-size: 17px;
+      line-height: 1.9;
+      max-width: 480px;
+    }
+    .banner-tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .banner-tags span {
+      background: rgba(99, 102, 241, 0.12);
+      color: var(--primary);
+      padding: 6px 18px;
+      border-radius: 100px;
+      font-size: 14px;
+      font-weight: 500;
+      border: 1px solid rgba(99, 102, 241, 0.15);
+    }
+    .banner-btns {
+      display: flex;
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 100px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(99, 102, 241, 0.4);
+      background: #4F46E5;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--text-dark);
+      border: 2px solid rgba(99, 102, 241, 0.25);
+      padding: 14px 28px;
+      border-radius: 100px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      backdrop-filter: blur(8px);
+    }
+    .btn-secondary:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+    /* 电脑窗口 */
+    .banner-right {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .computer-window {
+      width: 90%;
+      max-width: 560px;
+      background: #1E1B4B;
+      border-radius: 18px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      animation: windowFloat 6s ease-in-out infinite alternate;
+    }
+    @keyframes windowFloat {
+      0% {
+        transform: translateY(0) rotate(-1deg);
+      }
+      100% {
+        transform: translateY(-15px) rotate(1deg);
+      }
+    }
+    .window-bar {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.08);
+      gap: 8px;
+    }
+    .window-bar .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+    .window-bar .dot:nth-child(1) { background: #FF5F57; }
+    .window-bar .dot:nth-child(2) { background: #FEBC2E; }
+    .window-bar .dot:nth-child(3) { background: #28C840; }
+    .window-bar .address {
+      flex: 1;
+      margin-left: 8px;
+      height: 24px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+    .window-body {
+      display: flex;
+      padding: 0;
+      height: 340px;
+    }
+    .window-left {
+      width: 30%;
+      padding: 20px 12px;
+      background: rgba(255, 255, 255, 0.04);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-right: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .window-left .app-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #F59E0B, #EF4444);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+    .window-left .app-name {
+      color: white;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .window-left .app-list {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .window-left .app-list .item {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 14px;
+    }
+    .window-center {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+    }
+    .window-center svg {
+      width: 180px;
+      height: 180px;
+    }
+    .window-center .ring-text {
+      font-size: 22px;
+      font-weight: 700;
+      fill: white;
+    }
+    .window-center .ring-label {
+      font-size: 11px;
+      fill: rgba(255, 255, 255, 0.6);
+    }
+    .window-right {
+      width: 25%;
+      padding: 16px 12px;
+      border-left: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .window-right .param {
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+    .window-right .param .label {
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+    .window-right .param .value {
+      font-size: 16px;
+      color: white;
+      font-weight: 600;
+    }
+    /* ===== 核心优势 ===== */
+    .section-advantage {
+      padding: 80px 24px;
+      background: var(--bg-light);
+      position: relative;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .section-header h2 {
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+    .section-header .sub {
+      color: var(--text-gray);
+      font-size: 16px;
+    }
+    .advantage-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .advantage-card {
+      background: rgba(30, 27, 75, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: var(--radius-pill);
+      padding: 40px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.4s ease;
+      min-height: 260px;
+      justify-content: center;
+    }
+    .advantage-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(255, 255, 255, 0.25);
+      box-shadow: var(--shadow-lg);
+    }
+    .advantage-card .icon-wrap {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--accent-light);
+    }
+    .advantage-card h3 {
+      color: white;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .advantage-card p {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    @media (max-width: 768px) {
+      .advantage-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* ===== 精选视频 ===== */
+    .section-video {
+      padding: 80px 24px;
+      background: var(--bg-white);
+    }
+    .video-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .video-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.4s ease;
+    }
+    .video-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(99, 102, 241, 0.2);
+    }
+    .video-thumbnail {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+    }
+    .video-thumbnail .tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(8px);
+      color: white;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 100px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .video-thumbnail .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 54px;
+      height: 54px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s;
+      cursor: pointer;
+    }
+    .video-thumbnail .play-btn:hover {
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+    .video-thumbnail .duration {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      font-size: 12px;
+      padding: 2px 10px;
+      border-radius: 100px;
+    }
+    .video-info {
+      padding: 20px;
+    }
+    .video-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .video-desc {
+      font-size: 14px;
+      color: var(--text-gray);
+      line-height: 1.8;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+    .video-meta {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    .video-meta span {
+      font-size: 13px;
+      color: var(--text-light);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .video-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .video-tags .tag-video {
+      background: var(--primary);
+      color: white;
+      padding: 3px 12px;
+      border-radius: 100px;
+      font-size: 12px;
+    }
+    .video-tags .tag {
+      background: var(--bg-gray);
+      color: var(--text-gray);
+      padding: 3px 12px;
+      border-radius: 100px;
+      font-size: 12px;
+    }
+    @media (max-width: 768px) {
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* ===== 相关资讯 ===== */
+    .section-news {
+      padding: 80px 24px;
+      background: var(--bg-gray);
+    }
+    .section-divider {
+      width: 60px;
+      height: 4px;
+      background: var(--primary);
+      border-radius: 4px;
+      margin: 20px auto;
+    }
+    .news-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      grid-auto-rows: 1fr;
+    }
+    .news-card {
+      background: var(--bg-white);
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      min-height: 260px;
+      transition: all 0.4s ease;
+    }
+    .news-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(99, 102, 241, 0.15);
+    }
+    .news-date {
+      color: var(--primary);
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .news-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      line-height: 1.5;
+    }
+    .news-desc {
+      font-size: 14px;
+      color: var(--text-gray);
+      line-height: 1.8;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+      margin-bottom: 14px;
+    }
+    .news-link {
+      margin-top: auto;
+      color: var(--primary);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.3s;
+    }
+    .news-link:hover {
+      color: var(--text-dark);
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* ===== FAQ ===== */
+    .section-faq {
+      padding: 80px 24px;
+      background: var(--bg-light);
+    }
+    .faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .faq-item {
+      background: var(--bg-white);
+      border-radius: var(--radius);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    .faq-item:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(99, 102, 241, 0.15);
+    }
+    .faq-item.active {
+      box-shadow: var(--shadow-md);
+      border-color: rgba(99, 102, 241, 0.2);
+    }
+    .faq-question {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 24px;
+      cursor: pointer;
+      list-style: none;
+    }
+    .faq-question i {
+      color: var(--primary);
+      font-size: 18px;
+      width: 24px;
+      text-align: center;
+    }
+    .faq-question .q-text {
+      flex: 1;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+    .faq-question .toggle-icon {
+      color: var(--text-light);
+      font-size: 14px;
+      transition: transform 0.3s;
+    }
+    .faq-item.active .toggle-icon {
+      transform: rotate(180deg);
+      color: var(--primary);
+    }
+    .faq-answer {
+      display: none;
+      padding: 0 24px 20px 62px;
+      font-size: 15px;
+      color: var(--text-gray);
+      line-height: 1.8;
+    }
+    .faq-answer ul {
+      padding-left: 16px;
+    }
+    .faq-answer li {
+      margin-bottom: 6px;
+    }
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+    /* ===== 评论模块 ===== */
+    .section-comment {
+      padding: 80px 24px;
+      background: var(--bg-white);
+    }
+    .comment-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 28px;
+    }
+    .comment-form-wrapper {
+      background: var(--bg-gray);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      align-self: start;
+    }
+    .comment-form-wrapper h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--text-dark);
+    }
+    .comment-form input,
+    .comment-form textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid #E5E7EB;
+      border-radius: 12px;
+      font-size: 15px;
+      font-family: inherit;
+      margin-bottom: 16px;
+      background: white;
+      color: var(--text-dark);
+      transition: all 0.3s;
+      outline: none;
+    }
+    .comment-form input:focus,
+    .comment-form textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+    }
+    .comment-form textarea {
+      height: 120px;
+      resize: vertical;
+      line-height: 1.7;
+    }
+    .comment-form .submit-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 100px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .comment-form .submit-btn:hover {
+      background: #4F46E5;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+    }
+    .comment-list {
+      background: var(--bg-gray);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      max-height: 650px;
+      overflow-y: auto;
+    }
+    .comment-list .comment-item {
+      background: white;
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+      animation: fadeInUp 0.4s ease;
+    }
+    .comment-item .comment-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 10px;
+    }
+    .comment-item .avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--primary-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .comment-item .nickname {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-dark);
+      flex: 1;
+    }
+    .comment-item .date {
+      font-size: 12px;
+      color: var(--text-light);
+    }
+    .comment-item .tag-row {
+      margin-bottom: 8px;
+    }
+    .comment-item .tag-row .tag {
+      display: inline-block;
+      background: var(--primary-bg);
+      color: var(--primary);
+      font-size: 12px;
+      padding: 2px 10px;
+      border-radius: 100px;
+    }
+    .comment-item .content {
+      font-size: 14px;
+      color: var(--text-gray);
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    .comment-item .comment-actions {
+      display: flex;
+      gap: 20px;
+    }
+    .comment-item .comment-actions .action {
+      font-size: 13px;
+      color: var(--text-light);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+    .comment-item .comment-actions .action:hover {
+      color: var(--primary);
+    }
+    .comment-list .load-more {
+      text-align: center;
+      padding: 16px;
+      color: var(--text-light);
+      font-size: 14px;
+    }
+    .comment-list .load-more i {
+      display: block;
+      margin-top: 4px;
+      animation: bounceDown 1.5s infinite;
+    }
+    @keyframes bounceDown {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(6px);
+      }
+    }
+    @media (max-width: 768px) {
+      .comment-container {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* ===== 页脚 ===== */
+    .site-footer {
+      background: #1E1B4B;
+      padding: 40px 24px;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .site-footer .copyright {
+      margin-bottom: 8px;
+    }
+    .site-footer .disclaimer {
+      font-size: 13px;
+      opacity: 0.7;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    /* ===== 动画 ===== */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    body.loaded .banner-left {
+      animation: fadeInUp 0.8s ease;
+    }
+    body.loaded .computer-window {
+      animation: fadeInUp 1s ease;
+    }
+    /* ===== 滚动条美化 ===== */
+    .comment-list::-webkit-scrollbar {
+      width: 6px;
+    }
+    .comment-list::-webkit-scrollbar-thumb {
+      background: rgba(99, 102, 241, 0.2);
+      border-radius: 10px;
+    }
+    .comment-list::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    /* ===== 响应式 ===== */
+    @media (max-width: 1024px) {
+      .banner-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 20px 20px;
+      }
+      .banner-left {
+        align-items: center;
+      }
+      .banner-desc {
+        max-width: 100%;
+      }
+      .banner-tags {
+        justify-content: center;
+      }
+      .banner-btns {
+        justify-content: center;
+      }
+      .banner {
+        height: auto;
+        min-height: auto;
+        padding: 80px 0 40px;
+      }
+      .computer-window {
+        max-width: 100%;
+        margin-top: 30px;
+      }
+    }
+    @media (max-width: 768px) {
+      .banner h1 {
+        font-size: 36px;
+      }
+      .section-header h2 {
+        font-size: 28px;
+      }
+    }
+    @media (max-width: 480px) {
+      .banner h1 {
+        font-size: 28px;
+      }
+      .btn-primary,
+      .btn-secondary {
+        padding: 12px 20px;
+        font-size: 14px;
+      }
+      .window-body {
+        height: 280px;
+        flex-direction: column;
+      }
+      .window-left {
+        width: 100%;
+        flex-direction: row;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        justify-content: center;
+        gap: 12px;
+        padding: 10px;
+      }
+      .window-left .app-list {
+        flex-direction: row;
+        margin-top: 0;
+      }
+      .window-right {
+        width: 100%;
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== 固定导航栏 ===== -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="红桃视频首页">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet">
+            <path d="M12 21s-7-4.5-9-9c-1.5-3.5 0-7 3.5-7 2 0 4 1.5 5.5 3.5C13.5 6.5 15.5 5 17.5 5c3.5 0 5 3.5 3.5 7-2 4.5-9 9-9 9z"/>
+            <polygon points="10.5,9 16,12 10.5,15" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="logo-text">红桃视频</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#section-advantage">核心优势</a></li>
+        <li><a href="#section-video">精选视频</a></li>
+        <li><a href="#section-news">相关资讯</a></li>
+        <li><a href="#section-faq">常见问题</a></li>
+        <li><a href="#section-comment">留言反馈</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- ===== 首屏Banner ===== -->
+  <header class="banner">
+    <div class="banner-particles">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="banner-content">
+      <div class="banner-left">
+        <div class="banner-tag"><i class="fas fa-play-circle"></i>全网影视资源汇聚</div>
+        <h1>久久精彩在线视频6<br>畅享高清影视盛宴</h1>
+        <p class="banner-desc">海量影视资源实时更新，高清画质流畅播放，为您打造一站式在线观影平台。智能推荐引擎精准匹配用户喜好，让每一分钟都充满精彩。</p>
+        <div class="banner-tags">
+          <span>高清画质</span><span>秒开播放</span><span>多端同步</span><span>智能推荐</span>
+        </div>
+        <div class="banner-btns">
+          <a href="#section-video" class="btn-primary"><i class="fas fa-play"></i>立即观看</a>
+          <a href="#section-advantage" class="btn-secondary">了解更多</a>
+        </div>
+      </div>
+      <div class="banner-right">
+        <div class="computer-window">
+          <div class="window-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="address">https://www.hongtao-video.com</span>
+          </div>
+          <div class="window-body">
+            <div class="window-left">
+              <div class="app-icon"><i class="fas fa-play" style="color:white;font-size:20px;"></i></div>
+              <div class="app-name">红桃视频</div>
+              <div class="app-list">
+                <div class="item"><i class="fas fa-heart"></i></div>
+                <div class="item"><i class="fas fa-star"></i></div>
+                <div class="item"><i class="fas fa-fire"></i></div>
+              </div>
+            </div>
+            <div class="window-center">
+              <svg viewBox="0 0 100 100" width="180" height="180">
+                <defs>
+                  <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#6366F1"/>
+                    <stop offset="100%" stop-color="#F59E0B"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6"/>
+                <circle cx="50" cy="50" r="40" fill="none" stroke="url(#grad)" stroke-width="6" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="50">
+                  <animate attributeName="stroke-dashoffset" values="200;50;200" dur="4s" repeatCount="indefinite"/>
+                </circle>
+                <text x="50" y="55" text-anchor="middle" fill="white" font-size="20" font-weight="700">87%</text>
+                <text x="50" y="68" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="9">播放流畅度</text>
+              </svg>
+            </div>
+            <div class="window-right">
+              <div class="param"><span class="label">今日更新</span><span class="value">128部</span></div>
+              <div class="param"><span class="label">总视频量</span><span class="value">10万+</span></div>
+              <div class="param"><span class="label">活跃用户</span><span class="value">350万</span></div>
+              <div class="param"><span class="label">平均响秒</span><span class="value">0.8s</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ===== 核心优势 ===== -->
+  <section class="section-advantage" id="section-advantage">
+    <div class="section-header">
+      <h2>为何选择红桃视频</h2>
+      <p class="sub">四大核心优势打造极致观影体验</p>
+    </div>
+    <div class="advantage-grid">
+      <div class="advantage-card">
+        <div class="icon-wrap"><i class="fas fa-high-definition-video"></i></div>
+        <h3>高清画质</h3>
+        <p>从1080P到4K蓝光级清晰度，细腻画质让每个细节尽收眼底，带来极致的视觉享受。</p>
+      </div>
+      <div class="advantage-card">
+        <div class="icon-wrap"><i class="fas fa-bolt"></i></div>
+        <h3>极速播放</h3>
+        <p>智能CDN加速技术，毫秒级启动响应，网络波动自适应调整，杜绝卡顿拖影。</p>
+      </div>
+      <div class="advantage-card">
+        <div class="icon-wrap"><i class="fas fa-database"></i></div>
+        <h3>海量资源</h3>
+        <p>十万小时内容库，覆盖院线大片、独播剧集、经典综艺、少儿动漫，持续更新不掉队。</p>
+      </div>
+      <div class="advantage-card">
+        <div class="icon-wrap"><i class="fas fa-sync-alt"></i></div>
+        <h3>多端同步</h3>
+        <p>手机、平板、TV、网页全端覆盖，看完进度随时同步，无缝衔接观影场景。</p>
+      </div>
+      <div class="advantage-card">
+        <div class="icon-wrap"><i class="fas fa-rss"></i></div>
+        <h3>智能推荐</h3>
+        <p>AI算法深度解析你的观影偏好，从海量片库中精准推送专属内容，越看越懂你。</p>
+      </div>
+      <div class="advantage-card">
+        <div class="icon-wrap"><i class="fas fa-shield-alt"></i></div>
+        <h3>无广告干扰</h3>
+        <p>纯净观影环境，无弹窗广告无中插广告，沉浸式享受完整剧情不掉戏。</p>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 精选视频 ===== -->
+  <section class="section-video" id="section-video">
+    <div class="section-header">
+      <h2>今日<span style="color:var(--primary);">精选视频</span></h2>
+      <p class="sub">编辑推荐·热播好剧一网打尽</p>
+    </div>
+    <div class="video-grid">
+      <div class="video-card">
+        <div class="video-thumbnail" style="background:linear-gradient(135deg,#6366F1 0%,#8B5CF6 100%);">
+          <span class="tag"><i class="fas fa-tv"></i>热播剧</span>
+          <div class="play-btn"><i class="fas fa-play"></i></div>
+          <span class="duration">45:00</span>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">《山河锦绣》第一集</h3>
+          <p class="video-desc">讲述上世纪九十年代西北农村改革故事，一群普通人的奋斗史诗。</p>
+          <div class="video-meta">
+            <span><i class="fas fa-play"></i>128万播放</span>
+            <span><i class="fas fa-thumbs-up"></i>8.6万赞</span>
+          </div>
+          <div class="video-tags">
+            <span class="tag-video">热播</span>
+            <span class="tag">年代剧</span>
+            <span class="tag">国产剧</span>
+          </div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumbnail" style="background:linear-gradient(135deg,#F59E0B 0%,#EF4444 100%);">
+          <span class="tag"><i class="fas fa-film"></i>电影</span>
+          <div class="play-btn"><i class="fas fa-play"></i></div>
+          <span class="duration">02:15:30</span>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">《星际迷航》高清版</h3>
+          <p class="video-desc">一部关于宇宙探索的硬核科幻片，视觉效果震撼，科幻迷不容错过。</p>
+          <div class="video-meta">
+            <span><i class="fas fa-play"></i>86万播放</span>
+            <span><i class="fas fa-thumbs-up"></i>5.2万赞</span>
+          </div>
+          <div class="video-tags">
+            <span class="tag-video">科幻</span>
+            <span class="tag">大片</span>
+            <span class="tag">院线</span>
+          </div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumbnail" style="background:linear-gradient(135deg,#10B981 0%,#34D399 100%);">
+          <span class="tag"><i class="fas fa-video"></i>综艺</span>
+          <div class="play-btn"><i class="fas fa-play"></i></div>
+          <span class="duration">1:30:00</span>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">《青春有你》第十期</h3>
+          <p class="video-desc">紧张的舞台竞演环节，选手们带来精彩绝伦的表演，导师点评火花四射。</p>
+          <div class="video-meta">
+            <span><i class="fas fa-play"></i>95万播放</span>
+            <span><i class="fas fa-thumbs-up"></i>7.8万赞</span>
+          </div>
+          <div class="video-tags">
+            <span class="tag-video">综艺</span>
+            <span class="tag">选秀</span>
+            <span class="tag">独家</span>
+          </div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumbnail" style="background:linear-gradient(135deg,#3B82F6 0%,#06B6D4 100%);">
+          <span class="tag"><i class="fas fa-globe"></i>纪录片</span>
+          <div class="play-btn"><i class="fas fa-play"></i></div>
+          <span class="duration">49:50</span>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">《宇宙简史》EP03</h3>
+          <p class="video-desc">透过超高清镜头探索星系演化奥秘，见证宇宙壮丽奇观。</p>
+          <div class="video-meta">
+            <span><i class="fas fa-play"></i>56万播放</span>
+            <span><i class="fas fa-thumbs-up"></i>4.9万赞</span>
+          </div>
+          <div class="video-tags">
+            <span class="tag-video">纪录片</span>
+            <span class="tag">科普</span>
+            <span class="tag">高清</span>
+          </div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumbnail" style="background:linear-gradient(135deg,#EC4899 0%,#F43F5E 100%);">
+          <span class="tag"><i class="fas fa-heart"></i>爱情</span>
+          <div class="play-btn"><i class="fas fa-play"></i></div>
+          <span class="duration">38:20</span>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">《人间烟火》第15集</h3>
+          <p class="video-desc">都市男女的情感纠葛与成长故事，细腻真实的演绎引发共鸣。</p>
+          <div class="video-meta">
+            <span><i class="fas fa-play"></i>73万播放</span>
+            <span><i class="fas fa-thumbs-up"></i>5.5万赞</span>
+          </div>
+          <div class="video-tags">
+            <span class="tag-video">爱情</span>
+            <span class="tag">都市剧</span>
+          </div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumbnail" style="background:linear-gradient(135deg,#8B5CF6 0%,#D946EF 100%);">
+          <span class="tag"><i class="fas fa-mask"></i>悬疑</span>
+          <div class="play-btn"><i class="fas fa-play"></i></div>
+          <span class="duration">52:10</span>
+        </div>
+        <div class="video-info">
+          <h3 class="video-title">《迷雾追凶》大结局</h3>
+          <p class="video-desc">层层反转的悬疑推理剧，真凶身份终于浮出水面，真相令人震惊。</p>
+          <div class="video-meta">
+            <span><i class="fas fa-play"></i>110万播放</span>
+            <span><i class="fas fa-thumbs-up"></i>9.2万赞</span>
+          </div>
+          <div class="video-tags">
+            <span class="tag-video">悬疑</span>
+            <span class="tag">推理</span>
+            <span class="tag">完结</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 相关资讯 ===== -->
+  <section class="section-news" id="section-news">
+    <div class="section-header">
+      <h2>相关资讯</h2>
+      <p class="sub">行业动态·深度观察·独家解读</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-date">2026-03-15</div>
+        <h3 class="news-title">2026年春季档电影市场观察：多元题材齐发力</h3>
+        <p class="news-desc">今年春季档期影片类型丰富，从科幻大制作到现实题材文艺片均有不错表现，观众选择更多元化。</p>
+        <a href="#" class="news-link">查看详情 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026-03-12</div>
+        <h3 class="news-title">现实主义题材剧集为何持续霸屏？</h3>
+        <p class="news-desc">从《狂飙》到《繁花》，现实主义剧集凭借真实生活质感赢得口碑，揭示了观众对好故事的不变追求。</p>
+        <a href="#" class="news-link">查看详情 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026-03-08</div>
+        <h3 class="news-title">国产科幻电影特效技术新突破专访</h3>
+        <p class="news-desc">中国电影特效团队正迎来黄金发展期，虚拟拍摄技术的成熟为创作者打开了更大想象空间。</p>
+        <a href="#" class="news-link">查看详情 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026-03-02</div>
+        <h3 class="news-title">短视频时代长视频平台如何突围？</h3>
+        <p class="news-desc">面对短视频的冲击，长视频平台靠精品化内容、精细化运营重建用户粘性，差异化竞争成核心。</p>
+        <a href="#" class="news-link">查看详情 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026-02-25</div>
+        <h3 class="news-title">AI推荐算法如何重塑影视消费？</h3>
+        <p class="news-desc">算法推荐让好内容找到对的人，但也带来信息茧房隐忧，如何平衡个性化与多样性成为平台新课题。</p>
+        <a href="#" class="news-link">查看详情 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026-02-18</div>
+        <h3 class="news-title">网络剧精品化发展趋势全景解析</h3>
+        <p class="news-desc">从粗放生长到精品化制作，网剧市场经历多轮洗牌，类型化、短剧集、强剧情成为新主流。</p>
+        <a href="#" class="news-link">查看详情 →</a>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 常见问题FAQ ===== -->
+  <section class="section-faq" id="section-faq">
+    <div class="section-header">
+      <h2>常见问题答疑</h2>
+      <p class="sub">你想知道的都在这里</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item active">
+        <div class="faq-question">
+          <i class="fas fa-fire"></i>
+          <span class="q-text">《狂飙》为何能成为现象级剧集？</span>
+          <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <div class="faq-answer">
+          <ul>
+            <li>对社会现实问题的直面呈现引发观众广泛共鸣</li>
+            <li>张颂文等演员的精湛演技获得一致好评</li>
+            <li>节奏紧凑、悬念迭起的剧情让人欲罢不能</li>
+            <li>反派角色立体丰满，打破了非黑即白的传统塑造</li>
+            <li>播出期间社交话题持续霸榜，形成破圈传播效应</li>
+          </ul>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <i class="fas fa-satellite"></i>
+          <span class="q-text">《三体》电视剧做了哪些重要改编？</span>
+          <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <div class="faq-answer">
+          <ul>
+            <li>忠于原著核心设定，保留了红岸基地、古筝行动等关键情节</li>
+            <li>增加了人物互动细节，使汪淼等角色形象更加丰满</li>
+            <li>用镜头语言具象化了原文的宏大宇宙观描写</li>
+            <li>视觉特效团队打造了三体游戏、智子展开等名场面</li>
+            <li>整体改编获得原著读者和普通观众的双重认可</li>
+          </ul>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <i class="fas fa-rocket"></i>
+          <span class="q-text">《流浪地球2》有哪些核心看点？</span>
+          <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <div class="faq-answer">
+          <ul>
+            <li>震撼的硬核科幻视效，行星发动机等场景恢弘宏大</li>
+            <li>三条叙事线并行叙事，故事张力和情感层次丰富</li>
+            <li>刘德华、吴京等演员贡献了精彩表演</li>
+            <li>对数字生命、人类命运共同体等哲学命题进行了深入探讨</li>
+            <li>中国式科幻价值观的独特表达，展现了家园情怀</li>
+          </ul>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <i class="fas fa-palette"></i>
+          <span class="q-text">《繁花》的艺术特色体现在哪些方面？</span>
+          <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <div class="faq-answer">
+          <ul>
+            <li>王家卫导演标志性的极致视觉美学和光影运用</li>
+            <li>沪语对白赋予了浓郁的地域文化韵味</li>
+            <li>三线并行的叙事结构精打细磨，镜头语言细腻讲究</li>
+            <li>刻画了时代浪潮中小人物命运的浮沉</li>
+            <li>音乐与画面完美融合，营造出独特的年代氛围</li>
+          </ul>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <i class="fas fa-film"></i>
+          <span class="q-text">《奥本海默》为何值得一看？</span>
+          <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <div class="faq-answer">
+          <ul>
+            <li>诺兰导演的IMAX胶片拍摄带来极致的视听体验</li>
+            <li>基里安·墨菲的表演精准刻画了人物的内心世界</li>
+            <li>深入探索了科学家在道德困境中的挣扎与抉择</li>
+            <li>历史细节严谨还原，曼哈顿计划过程令人身临其境</li>
+            <li>实拍原子弹爆炸场景带来了震撼的视觉效果</li>
+          </ul>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <i class="fas fa-earth-americas"></i>
+          <span class="q-text">《地球脉动》纪录片的拍摄难度有多高？</span>
+          <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </div>
+        <div class="faq-answer">
+          <ul>
+            <li>摄制组历时数年跨越全球数十个国家进行野外拍摄</li>
+            <li>运用超高清摄像机和无人机等尖端设备捕捉珍贵画面</li>
+            <li>记录了许多此前从未被影像捕捉的野生动物行为</li>
+            <li>在极寒、极热、深海等极端环境下坚持完成了拍摄</li>
+            <li>制作精良的画面与音乐让观众真切感受到地球的壮美</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 评论留言模块 ===== -->
+  <section class="section-comment" id="section-comment">
+    <div class="section-header">
+      <h2>用户评论</h2>
+      <p class="sub">听听大家怎么说</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="comment-container">
+      <div class="comment-form-wrapper">
+        <h3><i class="fas fa-comment-dots" style="color:var(--primary);margin-right:6px;"></i>发布留言</h3>
+        <form class="comment-form" onsubmit="event.preventDefault();alert('感谢你的留言！');">
+          <input type="text" placeholder="你的昵称" maxlength="20" required>
+          <textarea placeholder="写下你对本站剧集、功能的看法与建议..." maxlength="500" required></textarea>
+          <button type="submit" class="submit-btn"><i class="fas fa-arrow-up"></i>发布留言</button>
+        </form>
+      </div>
+      <div class="comment-list" id="commentList">
+        <!-- JS动态渲染评论 -->
+        <div class="load-more" id="loadMoreHint">
+          <i class="fas fa-chevron-down"></i>
+          <span>向下滑动查看更多留言</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer">
+    <div class="copyright">
+      © 2026 久久精彩在线视频6 | 版权所有
+    </div>
+    <div class="disclaimer">
+      免责声明：本站所有影视资源均来自网络公开分享渠道，仅供用户学习交流使用，请勿用于任何商业用途。如有版权问题请联系我们删除。
+    </div>
+  </footer>
+  <!-- ===== JSON-LD结构化数据 ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "《狂飙》为何能成为现象级剧集？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "对社会现实问题的直面呈现引发广泛共鸣；张颂文等演员的精湛演技获得好评；节奏紧凑的剧情让人欲罢不能；反派角色立体丰满；社交话题持续霸榜形成破圈效应。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "《三体》电视剧做了哪些重要改编？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "忠于原著核心设定，保留红岸基地等关键情节；增加人物互动细节；视觉特效具象化宇宙观；古筝行动等名场面还原度高；获得原著粉丝高度评价。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "《流浪地球2》有哪些核心看点？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "震撼的硬核科幻视效；三条叙事线并行；刘德华、吴京出色表演；深入探讨数字生命等哲学命题；中国式科幻价值观的独特表达。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "《繁花》的艺术特色体现在哪些方面？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "王家卫导演的极致视觉美学；沪语对白彰显地域文化；精打慢磨的镜头语言；小人物在时代洪流中的命运浮沉；音乐与光影的完美融合。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "《奥本海默》为何值得一看？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "诺兰的IMAX胶片拍摄带来极致视听；基里安·墨菲的出色表演；深入探索科学家的道德困境；历史细节严谨还原；实拍原子弹爆炸场景震撼。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "《地球脉动》纪录片的拍摄难度有多高？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "摄制组历时数年跨越全球数十国；运用超高清设备和无人机；捕捉许多从未被记录的动物行为；极端环境下完成拍摄；精美画面与配乐令人惊叹。"
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "红桃视频精选热播剧集",
+    "description": "久久精彩在线视频6精选高清视频内容，涵盖热播剧、电影、综艺、纪录片等丰富类型。",
+    "thumbnailUrl": "https://www.hongtao-video.com/thumbnail.jpg",
+    "uploadDate": "2026-03-15",
+    "publisher": {
+      "@type": "Organization",
+      "name": "红桃视频"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "久久精彩在线视频6相关影视资讯动态",
+    "description": "涵盖影视行业动态、剧集深度解读、电影市场观察等多维度内容。",
+    "datePublished": "2026-03-15",
+    "publisher": {
+      "@type": "Organization",
+      "name": "红桃视频"
+    }
+  }
+  </script>
+  <script>
+    // ===== 页面加载动画 =====
+    document.body.classList.add('loaded');
+    // ===== FAQ 手风琴交互 =====
+    document.addEventListener('DOMContentLoaded', function() {
+      var faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function(item) {
+        var question = item.querySelector('.faq-question');
+        question.addEventListener('click', function() {
+          var isActive = item.classList.contains('active');
+          // 关闭所有
+          faqItems.forEach(function(i) {
+            i.classList.remove('active');
+          });
+          // 如果之前不是active，则打开当前
+          if (!isActive) {
+            item.classList.add('active');
+          }
+        });
+      });
+    });
+    // ===== 评论数据生成 =====
+    (function() {
+      var commentData = [
+        { name: '追剧小达人', tag: '热议', content: '红桃视频的画质真心棒！最近在追的山河锦绣画面太有质感了，色彩浓郁得像是电影一样，观感满分！', likes: 328, replies: 24 },
+        { name: '深夜观影人', tag: '理性', content: '比较了一下几个主流视频网站，红桃视频的启动速度和缓冲时间确实快很多，点开就能看，不用等。', likes: 156, replies: 12 },
+        { name: '老王聊影视', tag: '观点', content: '红桃视频的推荐算法有点东西，推给我的几部冷门佳作都非常对胃口，感觉比某些大站的推荐更懂我。', likes: 245, replies: 18 },
+        { name: '爱哭的猫猫', tag: '好评', content: '独播剧《繁花》太美了！王家卫的光影加上配乐简直绝了，感谢红桃视频独家上线！', likes: 412, replies: 31 },
+        { name: '剧迷小李', tag: '精彩', content: '《狂飙》大结局看得我热泪盈眶，红桃视频这个清晰度让细节都看得清清楚楚，安欣的眼泪太戳人了。', likes: 289, replies: 22 },
+        { name: '科幻迷sir', tag: '讨论', content: '三体电视剧在红桃视频上看真的太震撼了，古筝行动片段反复看了三遍，还原度真的高！', likes: 356, replies: 27 },
+        { name: '追剧小能手', tag: '催更', content: '山河锦绣播完一周了，第二季什么时候上啊！！红桃视频搞快点，等不及了！', likes: 198, replies: 15 },
+        { name: '咸鱼看电影', tag: '热门', content: '流浪地球2上线红桃视频了！立马标记想看，周末必须重温一遍，期待第三部！', likes: 267, replies: 14 },
+        { name: '小甜豆儿', tag: '好评', content: '红桃视频的儿童栏目做得特别好，我家孩子每天都看，动画片分类清晰，还有护眼模式，很贴心。', likes: 142, replies: 9 },
+        { name: '阿伟看剧', tag: '讨论', content: '讲真，红桃视频的翻译字幕质量比某些平台高出一个档次，Netflix剧的翻译也特别接地气。', likes: 89, replies: 6 },
+        { name: '观影手册', tag: '理性', content: '从产品角度分析，红桃视频的TV端适配做得很不错，遥控器操作流畅，和手机端同步也及时。', likes: 76, replies: 8 },
+        { name: '小星星', tag: '热议', content: '久久精彩在线视频6太好用了吧，出差用电脑看剧完全不卡，界面也很清爽没有乱七八糟的广告。', likes: 214, replies: 16 },
+        { name: '老戏骨', tag: '观点', content: '红桃视频引进的这些老片子选得很好，很多都是小时候的经典记忆，画质修复得不错。', likes: 178, replies: 11 },
+        { name: '海绵宝宝', tag: '好评', content: '昨天在红桃视频看完了《奥本海默》，IMAX胶片质感真的是在电脑上也能感受到那种震撼！', likes: 201, replies: 13 },
+        { name: '神奇海螺', tag: '精彩', content: '《地球脉动》在红桃视频的4K版本太太太美了！每一帧都是壁纸级别，真没想到纪录片能拍成这样。', likes: 324, replies: 25 },
+        { name: '碎碎念小姐', tag: '讨论', content: '为什么红桃视频上的《甄嬛传》弹幕这么有意思哈哈，看剧+看弹幕双倍快乐！', likes: 287, replies: 19 },
+        { name: '追剧不熬夜', tag: '理性', content: '红桃视频的夜间模式做得好，低亮度下看剧不刺眼，没有白底亮瞎眼的困扰，细节很用心。', likes: 65, replies: 3 },
+        { name: '爱评星的鱼', tag: '好评', content: '红桃视频近期新上线的美剧《最后生还者》评价很高，字幕翻译质量确实好，忠实原意。', likes: 153, replies: 10 },
+        { name: '北城以北', tag: '热议', content: '久久精彩在线视频6在PC端的体验流畅度真的可以，多标签切换不生硬，以后就用它看剧了。', likes: 132, replies: 7 },
+        { name: '南方以南', tag: '理性', content: '看了红桃视频的版权声明，引进的正版资源确实不少，为版权付费的意识值得点赞。', likes: 98, replies: 5 },
+        { name: '皮卡球球', tag: '催更', content: '红桃视频你告诉我《狂飙2》什么时候上线？我真的会谢，等得花儿都谢了，快上吧！', likes: 421, replies: 33 },
+        { name: '老白不吃菜', tag: '观点', content: '发现红桃视频的纪录片分类做得特别好，从自然到人文都覆盖到了，明显是花了心思在选品上。', likes: 176, replies: 12 },
+        { name: '小小微', tag: '好评', content: '红桃视频的播放历史同步功能太好了！在公司没看完的剧，回家在iPad上接着看，无缝衔接。', likes: 145, replies: 8 },
+        { name: '电影收藏家', tag: '热门', content: '红桃视频的豆瓣高分电影榜单很靠谱，照着片单看了十几部都没有踩雷，收藏推荐！', likes: 203, replies: 14 },
+        { name: '小笼包', tag: '讨论', content: '有一说一，久久精彩在线视频6的美剧更新速度挺快的，基本跟播到最新一集，好评。', likes: 121, replies: 6 },
+        { name: '无解方程', tag: '理性', content: '红桃视频没有弹窗广告这一点真的加分太多！之前用某平台被弹窗烦到弃用，现在清爽多了。', likes: 234, replies: 17 },
+        { name: '甜甜圈圈', tag: '热议', content: '红桃视频上《人间烟火》的讨论区太热闹了，感觉大家都被这部剧拿捏了，追到凌晨两点！', likes: 187, replies: 15 },
+        { name: '怀旧老剧迷', tag: '精彩', content: '红桃视频修复的老版《西游记》画质太好了！童年的记忆瞬间回来了，色彩还原度很舒服。', likes: 263, replies: 21 },
+        { name: '柠檬不酸', tag: '催更', content: '红桃视频快点上新剧！剧荒到开始看老剧了，不过《甄嬛传》确实百看不厌哈哈哈。', likes: 111, replies: 9 },
+        { name: '夜风轻拂', tag: '好评', content: '昨晚红桃视频看《星际迷航》，杜比音效一开，那飞船轰鸣声简直在耳边，沉浸感拉满！', likes: 165, replies: 11 },
+        { name: '杨梅酒', tag: '讨论', content: '红桃视频上《山花烂漫时》的置景和服化道也太用心了，九十年代的感觉非常真实。', likes: 143, replies: 10 },
+        { name: '阿司匹林', tag: '理性', content: '给红桃视频个建议：希望能增加倍速播放的快捷键调节，现在用鼠标点有点麻烦，希望优化！', likes: 58, replies: 7 },
+        { name: '柠檬气泡', tag: '热门', content: '红桃视频的国产动漫专区越来越强了！《灵笼2》上线当天就冲上热门第一，品质确实硬。', likes: 249, replies: 18 },
+        { name: '卡卡罗特', tag: '精彩', content: '红桃视频上《龙珠超》的修复版太棒了，童年记忆+高清画质，重新看一遍依然热血沸腾！', likes: 186, replies: 9 },
+        { name: '小笼包酱', tag: '好评', content: '红桃视频的客服响应速度很快，昨晚反馈了一个播放问题，几分钟就回复了，服务态度好。', likes: 67, replies: 4 },
+        { name: '下雨天', tag: '讨论', content: '觉得红桃视频的评论氛围挺好的，大家都在认真讨论剧情，不像有些平台全是无意义的刷屏。', likes: 134, replies: 8 },
+        { name: '六月的雨', tag: '理性', content: '红桃视频的会员价格在同类平台中属于中等偏上，但考虑到画质和无广告体验，性价比还是可以的。', likes: 95, replies: 7 },
+        { name: '慢半拍先生', tag: '热议', content: '为什么现在才用红桃视频？！之前一直用其他平台，现在发现这里的确有惊喜，转粉了。', likes: 168, replies: 13 },
+        { name: '芝士蛋糕', tag: '热门', content: '红桃视频上《令人心动的offer》新一季上线啦！职场的清醒与感动都在里面，追起来了！', likes: 179, replies: 12 },
+        { name: '小飞侠', tag: '好评', content: '久久精彩在线视频6无需下载客户端就能看高清视频，确实方便，在公司摸鱼利器（不是）。', likes: 256, replies: 20 },
+        { name: '东北小胖纸', tag: '观点', content: '说真的，红桃视频对国产剧的推荐有点东西，很多被低估的良心剧都是在这里发现的好片子。', likes: 147, replies: 9 },
+        { name: '糖醋排骨', tag: '催更', content: '红桃视频，《亲爱的热爱的2》到底有没有消息？在线等，挺急的！！！', likes: 213, replies: 16 },
+        { name: '柠檬绿茶', tag: '讨论', content: '红桃视频上的《黑镜》系列网评很高，看了一下翻译和注释，确实比某站有诚意多了。', likes: 88, replies: 5 },
+        { name: '山间清风', tag: '好评', content: '红桃视频的网页版就是方便，不用下载App，打开浏览器就能看，界面也好看加分！', likes: 172, replies: 8 },
+        { name: '奔跑的蜗牛', tag: '理性', content: '红桃视频的电视端+手机端联动体验不错，手机当遥控器用很顺手，希望以后能加一个续播功能。', likes: 64, replies: 4 },
+        { name: '红心火龙果', tag: '热门', content: '《封神第一部》在红桃视频上线了！那场面音效，必须用大屏加音响看才爽！', likes: 198, replies: 14 },
+        { name: '阿尔法', tag: '热议', content: '红桃视频的VIP值不值？我觉得对于高频追剧党来说太值了，光是无广告就省心很多。', likes: 144, replies: 11 },
+        { name: '月光宝盒', tag: '精彩', content: '红桃视频独播的《大江大河3》真是年代剧的天花板，全程无快进看完了，感动满满。', likes: 231, replies: 17 },
+        { name: '第五季节', tag: '讨论', content: '红桃视频的搜索功能挺智能的，拼音首字母也能搜到片名，还有一个别名搜索真的很方便。', likes: 76, replies: 5 },
+        { name: '心之所动', tag: '好评', content: '红桃视频的移动端流量自适应做得好，弱网环境下也能平滑播放，通勤路上看剧非常满意！', likes: 189, replies: 13 }
+      ];
+      // 生成近30天随机时间戳
+      var now = new Date();
+      var list = commentData.map(function(item, index) {
+        var daysAgo = Math.floor(Math.random() * 30);
+        var hoursAgo = Math.floor(Math.random() * 24);
+        var minsAgo = Math.floor(Math.random() * 60);
+        var date = new Date(now.getTime() - ((daysAgo * 24 * 60 + hoursAgo * 60 + minsAgo) * 60 * 1000));
+        var pad = function(n) { return n < 10 ? '0' + n : n; };
+        var dateStr = date.getFullYear() + '-' + pad(date.getMonth() + 1) + '-' + pad(date.getDate()) + ' ' + pad(date.getHours()) + ':' + pad(date.getMinutes());
+        return {
+          id: index,
+          name: item.name,
+          tag: item.tag,
+          content: item.content,
+          likes: item.likes,
+          replies: item.replies,
+          date: dateStr,
+          dateObj: date
+        };
+      });
+      // 按时间降序排序
+      list.sort(function(a, b) { return b.dateObj - a.dateObj; });
+      // 渲染评论
+      var container = document.getElementById('commentList');
+      var loadMoreHint = document.getElementById('loadMoreHint');
+      list.forEach(function(item) {
+        var div = document.createElement('div');
+        div.className = 'comment-item';
+        div.innerHTML = '<div class="comment-header">' +
+          '<div class="avatar">' + item.name.charAt(0) + '</div>' +
+          '<span class="nickname">' + item.name + '</span>' +
+          '<span class="date">' + item.date + '</span>' +
+          '</div>' +
+          '<div class="tag-row"><span class="tag">' + item.tag + '</span></div>' +
+          '<p class="content">' + item.content + '</p>' +
+          '<div class="comment-actions">' +
+          '<span class="action"><i class="far fa-comment"></i>回复</span>' +
+          '<span class="action"><i class="fas fa-thumbs-up"></i>' + item.likes + '</span>' +
+          '<span class="action"><i class="fas fa-comment-dots"></i>' + item.replies + '</span>' +
+          '</div>';
+        container.insertBefore(div, loadMoreHint);
+      });
+    })();
+  </script>
+</body>
+</html>
